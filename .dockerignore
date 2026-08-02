@@ -1,0 +1,13 @@
+node_modules
+dist
+.venv
+.env
+.env.*
+.vscode
+.git
+__pycache__
+*.pyc
+*.log
+npm-debug.log*
+pnpm-lock.yaml
+bun.lockb
